@@ -15,16 +15,20 @@ Supervised ML Models: Logistic Regression, Decision Tree, Random Forest, KNN
 
 Model Evaluation: Accuracy, Confusion Matrix, Classification Report
 
-Skills Gained:
+Techniques Used:
 
-Python, Pandas, NumPy, Scikit-Learn
+Data Cleaning & Preprocessing (handling missing values, encoding categorical variables)
 
-Data Analysis & Visualization
+Feature Scaling
 
-Model Selection & Performance Evaluation
+Supervised ML Models: Logistic Regression, Decision Tree, Random Forest, KNN, SVM (best accuracy achieved)
+
+Model Evaluation: Accuracy, Confusion Matrix, Classification Report
 
 Outcome:
 
 Successfully predicted loan eligibility status
+
+SVM model achieved the highest accuracy, making it the most effective model for this dataset
 
 Built a reusable workflow for future loan prediction tasks
